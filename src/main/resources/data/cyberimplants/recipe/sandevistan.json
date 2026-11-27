@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NRN",
+    "DCD",
+    "NRN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "R": "minecraft:redstone_block",
+    "D": "minecraft:diamond",
+    "C": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "cyberimplants:sandevistan",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IRI",
+    "DCD",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "D": "minecraft:diamond",
+    "C": "minecraft:nautilus_shell"
+  },
+  "result": {
+    "id": "cyberimplants:cyber_lungs",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cyberimplants",
+  "version": "${version}",
+  "name": "Cyber Implants",
+  "description": "14 кіберімплантів, включно з Сандевістаном (клавіша V).",
+  "authors": ["Friends"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.friends.cyberimplants.CyberImplantsMod"],
+    "client": ["com.friends.cyberimplants.CyberImplantsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
